@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1074393010266",
+    "project_id": "faceapp-727e8",
+    "storage_bucket": "faceapp-727e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1074393010266:android:fa77e79e56b25761de8863",
+        "android_client_info": {
+          "package_name": "com.wifiattendance.wifi_attendance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1074393010266-4cudlq4dkvmngni8atth6iolihith07k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCT2pTQWl001KjJO7TLyYvMxZ4EHoZfx8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1074393010266-4cudlq4dkvmngni8atth6iolihith07k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

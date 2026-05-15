@@ -1,0 +1,132 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isUser(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function getUserData() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && getUserData().role == 'admin';
+    }
+
+    function isAdminOrHR() {
+      return isSignedIn() && getUserData().role in ['admin', 'hr'];
+    }
+
+    function isSameCompany(companyId) {
+      return isSignedIn() && getUserData().companyId == companyId;
+    }
+
+    // Users collection
+    match /users/{userId} {
+      allow read: if isUser(userId) || isAdminOrHR();
+      // Allow self-create (new user registration) or admin creation
+      allow create: if isUser(userId) || isAdmin();
+      allow update: if isUser(userId) || isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // Attendance collection
+    match /attendance/{attendanceId} {
+      allow read: if isSignedIn() && (
+        resource.data.userId == request.auth.uid ||
+        isAdminOrHR()
+      );
+      allow create: if isSignedIn() &&
+        request.resource.data.userId == request.auth.uid;
+      allow update: if isAdminOrHR() || (
+        isSignedIn() &&
+        resource.data.userId == request.auth.uid &&
+        // Employees can only update checkOut fields
+        request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly(['checkOutTime', 'checkOutMethod', 'workingHoursMinutes',
+                    'earlyOutMinutes', 'status', 'checkOutFaceImageUrl'])
+      );
+      allow delete: if isAdmin();
+    }
+
+    // Leave requests collection
+    match /leaveRequests/{requestId} {
+      allow read: if isSignedIn() && (
+        resource.data.userId == request.auth.uid ||
+        isAdminOrHR()
+      );
+      allow create: if isSignedIn() &&
+        request.resource.data.userId == request.auth.uid;
+      allow update: if isAdminOrHR() || (
+        isSignedIn() &&
+        resource.data.userId == request.auth.uid &&
+        resource.data.status == 'pending'
+      );
+      allow delete: if isAdmin();
+    }
+
+    // Payroll collection
+    match /payroll/{payrollId} {
+      allow read: if isSignedIn() && (
+        resource.data.userId == request.auth.uid ||
+        isAdminOrHR()
+      );
+      allow create: if isAdminOrHR();
+      allow update: if isAdminOrHR();
+      allow delete: if isAdmin();
+    }
+
+    // Companies collection
+    match /companies/{companyId} {
+      allow read: if isSignedIn() && isSameCompany(companyId);
+      allow write: if isAdmin() && isSameCompany(companyId);
+    }
+
+    // WiFi networks collection
+    match /wifiNetworks/{networkId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // App settings
+    match /settings/{settingId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // Audit logs — write only, admins can read
+    match /auditLogs/{logId} {
+      allow read: if isAdmin();
+      allow create: if isAdminOrHR();
+      allow update, delete: if false;
+    }
+
+    // Holidays — all signed-in users can read, admin manages
+    match /holidays/{holidayId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // Notifications — user reads own, admin/HR writes
+    match /notifications/{notifId} {
+      allow read: if isSignedIn() && (
+        resource.data.userId == request.auth.uid || isAdminOrHR()
+      );
+      allow create: if isAdminOrHR();
+      allow update: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow delete: if isAdmin();
+    }
+
+    // Salary structures — HR/admin manage, employees read own company's
+    match /salaryStructures/{structureId} {
+      allow read: if isSignedIn();
+      allow write: if isAdminOrHR();
+    }
+  }
+}

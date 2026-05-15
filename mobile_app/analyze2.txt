@@ -1,0 +1,112 @@
+﻿Analyzing lib...                                                
+
+  error - Target of URI doesn't exist: '../providers/app_providers.dart' - lib\config\app_router.dart:3:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/auth/login_screen.dart' - lib\config\app_router.dart:4:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/auth/forgot_password_screen.dart' - lib\config\app_router.dart:5:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/home/home_screen.dart' - lib\config\app_router.dart:6:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/attendance/attendance_history_screen.dart' - lib\config\app_router.dart:7:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/attendance/attendance_detail_screen.dart' - lib\config\app_router.dart:8:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/face/face_registration_screen.dart' - lib\config\app_router.dart:9:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/face/check_in_screen.dart' - lib\config\app_router.dart:10:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/face/check_out_screen.dart' - lib\config\app_router.dart:11:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/leave/leave_request_screen.dart' - lib\config\app_router.dart:12:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/leave/leave_history_screen.dart' - lib\config\app_router.dart:13:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/payroll/payroll_summary_screen.dart' - lib\config\app_router.dart:14:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/payroll/payroll_detail_screen.dart' - lib\config\app_router.dart:15:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/employee/profile/profile_screen.dart' - lib\config\app_router.dart:16:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/admin/dashboard/admin_dashboard_screen.dart' - lib\config\app_router.dart:17:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/admin/employees/employee_list_screen.dart' - lib\config\app_router.dart:18:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/admin/employees/employee_form_screen.dart' - lib\config\app_router.dart:19:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/admin/attendance/admin_attendance_screen.dart' - lib\config\app_router.dart:20:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/admin/attendance/attendance_correction_screen.dart' - lib\config\app_router.dart:21:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/admin/payroll/admin_payroll_screen.dart' - lib\config\app_router.dart:22:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/admin/settings/company_settings_screen.dart' - lib\config\app_router.dart:23:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/admin/settings/wifi_config_screen.dart' - lib\config\app_router.dart:24:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../screens/admin/reports/reports_screen.dart' - lib\config\app_router.dart:25:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: 'splash_screen.dart' - lib\config\app_router.dart:26:8 - uri_does_not_exist
+  error - Undefined name 'authStateProvider' - lib\config\app_router.dart:29:31 - undefined_identifier
+  error - Undefined name 'currentUserStreamProvider' - lib\config\app_router.dart:30:33 - undefined_identifier
+  error - The name 'SplashScreen' isn't a class - lib\config\app_router.dart:49:58 - creation_with_non_type
+  error - The name 'LoginScreen' isn't a class - lib\config\app_router.dart:50:57 - creation_with_non_type
+  error - The name 'ForgotPasswordScreen' isn't a class - lib\config\app_router.dart:51:67 - creation_with_non_type
+  error - The name 'HomeScreen' isn't a class - lib\config\app_router.dart:54:56 - creation_with_non_type
+  error - The name 'CheckInScreen' isn't a class - lib\config\app_router.dart:55:60 - creation_with_non_type
+  error - The name 'CheckOutScreen' isn't a class - lib\config\app_router.dart:56:61 - creation_with_non_type
+  error - The name 'FaceRegistrationScreen' isn't a class - lib\config\app_router.dart:57:69 - creation_with_non_type
+  error - The name 'AttendanceHistoryScreen' isn't a class - lib\config\app_router.dart:58:70 - creation_with_non_type
+  error - The function 'AttendanceDetailScreen' isn't defined - lib\config\app_router.dart:61:32 - undefined_function
+  error - The name 'LeaveRequestScreen' isn't a class - lib\config\app_router.dart:63:65 - creation_with_non_type
+  error - The name 'LeaveHistoryScreen' isn't a class - lib\config\app_router.dart:64:65 - creation_with_non_type
+  error - The name 'PayrollSummaryScreen' isn't a class - lib\config\app_router.dart:65:59 - creation_with_non_type
+  error - The function 'PayrollDetailScreen' isn't defined - lib\config\app_router.dart:68:32 - undefined_function
+  error - The name 'ProfileScreen' isn't a class - lib\config\app_router.dart:70:59 - creation_with_non_type
+  error - The name 'AdminDashboardScreen' isn't a class - lib\config\app_router.dart:73:57 - creation_with_non_type
+  error - The name 'EmployeeListScreen' isn't a class - lib\config\app_router.dart:74:67 - creation_with_non_type
+  error - The function 'EmployeeFormScreen' isn't defined - lib\config\app_router.dart:77:32 - undefined_function
+  error - The name 'EmployeeFormScreen' isn't a class - lib\config\app_router.dart:79:71 - creation_with_non_type
+  error - The name 'AdminAttendanceScreen' isn't a class - lib\config\app_router.dart:80:68 - creation_with_non_type
+  error - The function 'AttendanceCorrectionScreen' isn't defined - lib\config\app_router.dart:83:32 - undefined_function
+  error - The name 'AdminPayrollScreen' isn't a class - lib\config\app_router.dart:85:65 - creation_with_non_type
+  error - The name 'CompanySettingsScreen' isn't a class - lib\config\app_router.dart:86:66 - creation_with_non_type
+  error - The name 'WifiConfigScreen' isn't a class - lib\config\app_router.dart:87:69 - creation_with_non_type
+  error - The name 'ReportsScreen' isn't a class - lib\config\app_router.dart:88:65 - creation_with_non_type
+warning - Unused import: 'package:firebase_auth/firebase_auth.dart' - lib\core\services\auto_checkout_service.dart:3:8 - unused_import
+warning - Unused import: 'package:image/image.dart' - lib\core\services\face_verification_service.dart:4:8 - unused_import
+warning - The value of the field '_isInitialized' isn't used - lib\core\services\face_verification_service.dart:10:8 - unused_field
+  error - Undefined class 'WriteBuffer' - lib\core\services\face_verification_service.dart:40:13 - undefined_class
+  error - The method 'WriteBuffer' isn't defined for the type 'FaceVerificationService' - lib\core\services\face_verification_service.dart:40:36 - undefined_method
+warning - The value of the field '_earthRadiusMeters' isn't used - lib\core\services\location_service.dart:5:23 - unused_field
+warning - Unused import: '../../../providers/app_providers.dart' - lib\presentation\screens\admin\attendance\admin_attendance_screen.dart:9:8 - unused_import
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\admin\attendance\admin_attendance_screen.dart:137:15 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\admin\attendance\admin_attendance_screen.dart:137:29 - prefer_const_literals_to_create_immutables
+warning - Unused import: 'package:intl/intl.dart' - lib\presentation\screens\admin\attendance\attendance_correction_screen.dart:5:8 - unused_import
+   info - Statements in an if should be enclosed in a block - lib\presentation\screens\admin\employees\employee_form_screen.dart:35:36 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\presentation\screens\admin\employees\employee_form_screen.dart:36:10 - curly_braces_in_flow_control_structures
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\admin\payroll\admin_payroll_screen.dart:33:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\admin\payroll\admin_payroll_screen.dart:34:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\admin\payroll\admin_payroll_screen.dart:36:22 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\admin\payroll\admin_payroll_screen.dart:36:85 - prefer_const_literals_to_create_immutables
+warning - Unused import: '../../../../core/constants/app_strings.dart' - lib\presentation\screens\employee\face\check_in_screen.dart:10:8 - unused_import
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\employee\face\check_in_screen.dart:297:9 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\employee\face\check_in_screen.dart:298:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\employee\face\check_out_screen.dart:148:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\employee\face\check_out_screen.dart:148:48 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\employee\face\check_out_screen.dart:148:77 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\employee\face\face_registration_screen.dart:112:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\employee\face\face_registration_screen.dart:112:40 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\employee\face\face_registration_screen.dart:112:69 - prefer_const_constructors
+warning - Unused import: '../../../widgets/common/status_badge.dart' - lib\presentation\screens\employee\home\home_screen.dart:7:8 - unused_import
+  error - The named parameter 'attendance' is required, but there's no corresponding argument - lib\presentation\screens\employee\home\home_screen.dart:54:17 - missing_required_argument
+  error - The named parameter 'attendanceAsync' isn't defined - lib\presentation\screens\employee\home\home_screen.dart:55:19 - undefined_named_parameter
+  error - The named parameter 'user' isn't defined - lib\presentation\screens\employee\home\home_screen.dart:56:19 - undefined_named_parameter
+   info - Statements in an if should be enclosed in a block - lib\presentation\screens\employee\leave\leave_request_screen.dart:40:21 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\presentation\screens\employee\leave\leave_request_screen.dart:41:14 - curly_braces_in_flow_control_structures
+   info - The 'child' argument should be last in widget constructor invocations - lib\presentation\screens\employee\profile\profile_screen.dart:33:21 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\attendance\today_status_card.dart:60:15 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\widgets\attendance\today_status_card.dart:60:29 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:41:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:42:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:43:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:44:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:45:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:46:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:47:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:50:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:52:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:52:47 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:54:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:55:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:56:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:57:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:58:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:59:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\common\app_drawer.dart:60:17 - prefer_const_constructors
+
+flutter : 101 issues found. (ran in 8.3s)
+At line:1 char:1
++ flutter analyze lib 2>&1 | Out-File analyze2.txt -Encoding utf8 ; Get ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (101 issues found. (ran in 8.3s):S 
+   tring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
